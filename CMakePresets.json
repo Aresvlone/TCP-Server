@@ -1,0 +1,79 @@
+{
+  "version": 3,
+  "cmakeMinimumRequired": {
+    "major": 3,
+    "minor": 16,
+    "patch": 0
+  },
+  "configurePresets": [
+    {
+      "name": "default",
+      "displayName": "Default",
+      "description": "Build without sanitizers",
+      "binaryDir": "${sourceDir}/build/default",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Debug",
+        "SANITIZE": "none"
+      }
+    },
+    {
+      "name": "address",
+      "displayName": "AddressSanitizer",
+      "description": "Build with AddressSanitizer (-DSANITIZE=address)",
+      "binaryDir": "${sourceDir}/build/address",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Debug",
+        "SANITIZE": "address"
+      }
+    },
+    {
+      "name": "asan",
+      "displayName": "AddressSanitizer (alias)",
+      "description": "Alias for address preset (-DSANITIZE=address)",
+      "inherits": "address"
+    },
+    {
+      "name": "thread",
+      "displayName": "ThreadSanitizer",
+      "description": "Build with ThreadSanitizer (-DSANITIZE=thread)",
+      "binaryDir": "${sourceDir}/build/thread",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Debug",
+        "SANITIZE": "thread"
+      }
+    },
+    {
+      "name": "tsan",
+      "displayName": "ThreadSanitizer (alias)",
+      "description": "Alias for thread preset (-DSANITIZE=thread)",
+      "inherits": "thread"
+    }
+  ],
+  "buildPresets": [
+    {
+      "name": "default",
+      "displayName": "Default Build",
+      "configurePreset": "default"
+    },
+    {
+      "name": "address",
+      "displayName": "AddressSanitizer Build",
+      "configurePreset": "address"
+    },
+    {
+      "name": "asan",
+      "displayName": "ASan Build",
+      "configurePreset": "asan"
+    },
+    {
+      "name": "thread",
+      "displayName": "ThreadSanitizer Build",
+      "configurePreset": "thread"
+    },
+    {
+      "name": "tsan",
+      "displayName": "TSan Build",
+      "configurePreset": "tsan"
+    }
+  ]
+}

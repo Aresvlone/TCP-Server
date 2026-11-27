@@ -1,0 +1,12 @@
+FrameDecoderTest.UsesFourByteBigEndianHeader 1 0.0150064
+FrameDecoderTest.HandlesHeaderSplitAcrossFeeds 1 0.0186672
+FrameDecoderTest.HandlesPayloadSplitAcrossFeeds 1 0.0180705
+FrameDecoderTest.ReturnsSeveralFramesFromOneFeed 1 0.00904804
+FrameDecoderTest.KeepsLeftoverBytesForTheNextFeed 1 0.0149365
+FrameDecoderTest.RejectsZeroLength 1 0.0182563
+FrameDecoderTest.RejectsOversizedLength 1 0.0121009
+FrameDecoderTest.RejectsFrameLargerThanMaximum 1 0.0174904
+FrameDecoderTest.HandlesManySmallFramesInOneFeed 1 0.0136495
+thread_pool_test 1 0.0251921
+all_tests 1 0.107478
+---

@@ -1,0 +1,10 @@
+FrameDecoderTest.HandlesHeaderSplitAcrossFeeds 1 0.0023298
+FrameDecoderTest.HandlesPayloadSplitAcrossFeeds 1 0.00194722
+FrameDecoderTest.ReturnsSeveralFramesFromOneFeed 1 0.0019421
+FrameDecoderTest.KeepsLeftoverBytesForTheNextFeed 1 0.00192985
+FrameDecoderTest.RejectsZeroLength 1 0.00193089
+FrameDecoderTest.RejectsOversizedLength 1 0.000908819
+FrameDecoderTest.HandlesManySmallFramesInOneFeed 1 0.00297283
+thread_pool_test 1 0.0199515
+all_tests 1 0.0771568
+---

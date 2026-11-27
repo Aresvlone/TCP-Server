@@ -1,0 +1,5 @@
+if(EXISTS "/home/aresvlone/Downloads/Projects/TCP Server/build-asan-ubsan/protocol_test[1]_tests.cmake")
+  include("/home/aresvlone/Downloads/Projects/TCP Server/build-asan-ubsan/protocol_test[1]_tests.cmake")
+else()
+  add_test(protocol_test_NOT_BUILT protocol_test_NOT_BUILT)
+endif()

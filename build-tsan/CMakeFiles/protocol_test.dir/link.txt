@@ -1,0 +1,1 @@
+/usr/bin/c++ -g -Wl,--dependency-file=CMakeFiles/protocol_test.dir/link.d CMakeFiles/protocol_test.dir/tests/protocol_test.cpp.o CMakeFiles/protocol_test.dir/src/protocol.cpp.o -o protocol_test  lib/libgtest_main.a lib/libgtest.a

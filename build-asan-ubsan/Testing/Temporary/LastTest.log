@@ -1,0 +1,301 @@
+Start testing: Oct 10 18:46 IST
+----------------------------------------------------------
+1/11 Testing: FrameDecoderTest.UsesFourByteBigEndianHeader
+1/11 Test: FrameDecoderTest.UsesFourByteBigEndianHeader
+Command: "/home/aresvlone/Downloads/Projects/TCP Server/build-asan-ubsan/protocol_test" "--gtest_filter=FrameDecoderTest.UsesFourByteBigEndianHeader" "--gtest_also_run_disabled_tests"
+Directory: /home/aresvlone/Downloads/Projects/TCP Server/build-asan-ubsan
+"FrameDecoderTest.UsesFourByteBigEndianHeader" start time: Oct 10 18:46 IST
+Output:
+----------------------------------------------------------
+Running main() from /home/aresvlone/Downloads/Projects/TCP Server/build-asan-ubsan/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = FrameDecoderTest.UsesFourByteBigEndianHeader
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from FrameDecoderTest
+[ RUN      ] FrameDecoderTest.UsesFourByteBigEndianHeader
+[       OK ] FrameDecoderTest.UsesFourByteBigEndianHeader (0 ms)
+[----------] 1 test from FrameDecoderTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"FrameDecoderTest.UsesFourByteBigEndianHeader" end time: Oct 10 18:46 IST
+"FrameDecoderTest.UsesFourByteBigEndianHeader" time elapsed: 00:00:00
+----------------------------------------------------------
+
+2/11 Testing: FrameDecoderTest.HandlesHeaderSplitAcrossFeeds
+2/11 Test: FrameDecoderTest.HandlesHeaderSplitAcrossFeeds
+Command: "/home/aresvlone/Downloads/Projects/TCP Server/build-asan-ubsan/protocol_test" "--gtest_filter=FrameDecoderTest.HandlesHeaderSplitAcrossFeeds" "--gtest_also_run_disabled_tests"
+Directory: /home/aresvlone/Downloads/Projects/TCP Server/build-asan-ubsan
+"FrameDecoderTest.HandlesHeaderSplitAcrossFeeds" start time: Oct 10 18:46 IST
+Output:
+----------------------------------------------------------
+Running main() from /home/aresvlone/Downloads/Projects/TCP Server/build-asan-ubsan/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = FrameDecoderTest.HandlesHeaderSplitAcrossFeeds
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from FrameDecoderTest
+[ RUN      ] FrameDecoderTest.HandlesHeaderSplitAcrossFeeds
+[       OK ] FrameDecoderTest.HandlesHeaderSplitAcrossFeeds (0 ms)
+[----------] 1 test from FrameDecoderTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"FrameDecoderTest.HandlesHeaderSplitAcrossFeeds" end time: Oct 10 18:46 IST
+"FrameDecoderTest.HandlesHeaderSplitAcrossFeeds" time elapsed: 00:00:00
+----------------------------------------------------------
+
+3/11 Testing: FrameDecoderTest.HandlesPayloadSplitAcrossFeeds
+3/11 Test: FrameDecoderTest.HandlesPayloadSplitAcrossFeeds
+Command: "/home/aresvlone/Downloads/Projects/TCP Server/build-asan-ubsan/protocol_test" "--gtest_filter=FrameDecoderTest.HandlesPayloadSplitAcrossFeeds" "--gtest_also_run_disabled_tests"
+Directory: /home/aresvlone/Downloads/Projects/TCP Server/build-asan-ubsan
+"FrameDecoderTest.HandlesPayloadSplitAcrossFeeds" start time: Oct 10 18:46 IST
+Output:
+----------------------------------------------------------
+Running main() from /home/aresvlone/Downloads/Projects/TCP Server/build-asan-ubsan/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = FrameDecoderTest.HandlesPayloadSplitAcrossFeeds
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from FrameDecoderTest
+[ RUN      ] FrameDecoderTest.HandlesPayloadSplitAcrossFeeds
+[       OK ] FrameDecoderTest.HandlesPayloadSplitAcrossFeeds (0 ms)
+[----------] 1 test from FrameDecoderTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"FrameDecoderTest.HandlesPayloadSplitAcrossFeeds" end time: Oct 10 18:46 IST
+"FrameDecoderTest.HandlesPayloadSplitAcrossFeeds" time elapsed: 00:00:00
+----------------------------------------------------------
+
+4/11 Testing: FrameDecoderTest.ReturnsSeveralFramesFromOneFeed
+4/11 Test: FrameDecoderTest.ReturnsSeveralFramesFromOneFeed
+Command: "/home/aresvlone/Downloads/Projects/TCP Server/build-asan-ubsan/protocol_test" "--gtest_filter=FrameDecoderTest.ReturnsSeveralFramesFromOneFeed" "--gtest_also_run_disabled_tests"
+Directory: /home/aresvlone/Downloads/Projects/TCP Server/build-asan-ubsan
+"FrameDecoderTest.ReturnsSeveralFramesFromOneFeed" start time: Oct 10 18:46 IST
+Output:
+----------------------------------------------------------
+Running main() from /home/aresvlone/Downloads/Projects/TCP Server/build-asan-ubsan/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = FrameDecoderTest.ReturnsSeveralFramesFromOneFeed
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from FrameDecoderTest
+[ RUN      ] FrameDecoderTest.ReturnsSeveralFramesFromOneFeed
+[       OK ] FrameDecoderTest.ReturnsSeveralFramesFromOneFeed (0 ms)
+[----------] 1 test from FrameDecoderTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"FrameDecoderTest.ReturnsSeveralFramesFromOneFeed" end time: Oct 10 18:46 IST
+"FrameDecoderTest.ReturnsSeveralFramesFromOneFeed" time elapsed: 00:00:00
+----------------------------------------------------------
+
+5/11 Testing: FrameDecoderTest.KeepsLeftoverBytesForTheNextFeed
+5/11 Test: FrameDecoderTest.KeepsLeftoverBytesForTheNextFeed
+Command: "/home/aresvlone/Downloads/Projects/TCP Server/build-asan-ubsan/protocol_test" "--gtest_filter=FrameDecoderTest.KeepsLeftoverBytesForTheNextFeed" "--gtest_also_run_disabled_tests"
+Directory: /home/aresvlone/Downloads/Projects/TCP Server/build-asan-ubsan
+"FrameDecoderTest.KeepsLeftoverBytesForTheNextFeed" start time: Oct 10 18:46 IST
+Output:
+----------------------------------------------------------
+Running main() from /home/aresvlone/Downloads/Projects/TCP Server/build-asan-ubsan/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = FrameDecoderTest.KeepsLeftoverBytesForTheNextFeed
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from FrameDecoderTest
+[ RUN      ] FrameDecoderTest.KeepsLeftoverBytesForTheNextFeed
+[       OK ] FrameDecoderTest.KeepsLeftoverBytesForTheNextFeed (0 ms)
+[----------] 1 test from FrameDecoderTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"FrameDecoderTest.KeepsLeftoverBytesForTheNextFeed" end time: Oct 10 18:46 IST
+"FrameDecoderTest.KeepsLeftoverBytesForTheNextFeed" time elapsed: 00:00:00
+----------------------------------------------------------
+
+6/11 Testing: FrameDecoderTest.RejectsZeroLength
+6/11 Test: FrameDecoderTest.RejectsZeroLength
+Command: "/home/aresvlone/Downloads/Projects/TCP Server/build-asan-ubsan/protocol_test" "--gtest_filter=FrameDecoderTest.RejectsZeroLength" "--gtest_also_run_disabled_tests"
+Directory: /home/aresvlone/Downloads/Projects/TCP Server/build-asan-ubsan
+"FrameDecoderTest.RejectsZeroLength" start time: Oct 10 18:46 IST
+Output:
+----------------------------------------------------------
+Running main() from /home/aresvlone/Downloads/Projects/TCP Server/build-asan-ubsan/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = FrameDecoderTest.RejectsZeroLength
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from FrameDecoderTest
+[ RUN      ] FrameDecoderTest.RejectsZeroLength
+[       OK ] FrameDecoderTest.RejectsZeroLength (0 ms)
+[----------] 1 test from FrameDecoderTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"FrameDecoderTest.RejectsZeroLength" end time: Oct 10 18:46 IST
+"FrameDecoderTest.RejectsZeroLength" time elapsed: 00:00:00
+----------------------------------------------------------
+
+7/11 Testing: FrameDecoderTest.RejectsOversizedLength
+7/11 Test: FrameDecoderTest.RejectsOversizedLength
+Command: "/home/aresvlone/Downloads/Projects/TCP Server/build-asan-ubsan/protocol_test" "--gtest_filter=FrameDecoderTest.RejectsOversizedLength" "--gtest_also_run_disabled_tests"
+Directory: /home/aresvlone/Downloads/Projects/TCP Server/build-asan-ubsan
+"FrameDecoderTest.RejectsOversizedLength" start time: Oct 10 18:46 IST
+Output:
+----------------------------------------------------------
+Running main() from /home/aresvlone/Downloads/Projects/TCP Server/build-asan-ubsan/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = FrameDecoderTest.RejectsOversizedLength
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from FrameDecoderTest
+[ RUN      ] FrameDecoderTest.RejectsOversizedLength
+[       OK ] FrameDecoderTest.RejectsOversizedLength (0 ms)
+[----------] 1 test from FrameDecoderTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"FrameDecoderTest.RejectsOversizedLength" end time: Oct 10 18:46 IST
+"FrameDecoderTest.RejectsOversizedLength" time elapsed: 00:00:00
+----------------------------------------------------------
+
+8/11 Testing: FrameDecoderTest.RejectsFrameLargerThanMaximum
+8/11 Test: FrameDecoderTest.RejectsFrameLargerThanMaximum
+Command: "/home/aresvlone/Downloads/Projects/TCP Server/build-asan-ubsan/protocol_test" "--gtest_filter=FrameDecoderTest.RejectsFrameLargerThanMaximum" "--gtest_also_run_disabled_tests"
+Directory: /home/aresvlone/Downloads/Projects/TCP Server/build-asan-ubsan
+"FrameDecoderTest.RejectsFrameLargerThanMaximum" start time: Oct 10 18:46 IST
+Output:
+----------------------------------------------------------
+Running main() from /home/aresvlone/Downloads/Projects/TCP Server/build-asan-ubsan/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = FrameDecoderTest.RejectsFrameLargerThanMaximum
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from FrameDecoderTest
+[ RUN      ] FrameDecoderTest.RejectsFrameLargerThanMaximum
+[       OK ] FrameDecoderTest.RejectsFrameLargerThanMaximum (0 ms)
+[----------] 1 test from FrameDecoderTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"FrameDecoderTest.RejectsFrameLargerThanMaximum" end time: Oct 10 18:46 IST
+"FrameDecoderTest.RejectsFrameLargerThanMaximum" time elapsed: 00:00:00
+----------------------------------------------------------
+
+9/11 Testing: FrameDecoderTest.HandlesManySmallFramesInOneFeed
+9/11 Test: FrameDecoderTest.HandlesManySmallFramesInOneFeed
+Command: "/home/aresvlone/Downloads/Projects/TCP Server/build-asan-ubsan/protocol_test" "--gtest_filter=FrameDecoderTest.HandlesManySmallFramesInOneFeed" "--gtest_also_run_disabled_tests"
+Directory: /home/aresvlone/Downloads/Projects/TCP Server/build-asan-ubsan
+"FrameDecoderTest.HandlesManySmallFramesInOneFeed" start time: Oct 10 18:46 IST
+Output:
+----------------------------------------------------------
+Running main() from /home/aresvlone/Downloads/Projects/TCP Server/build-asan-ubsan/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = FrameDecoderTest.HandlesManySmallFramesInOneFeed
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from FrameDecoderTest
+[ RUN      ] FrameDecoderTest.HandlesManySmallFramesInOneFeed
+[       OK ] FrameDecoderTest.HandlesManySmallFramesInOneFeed (1 ms)
+[----------] 1 test from FrameDecoderTest (1 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (1 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"FrameDecoderTest.HandlesManySmallFramesInOneFeed" end time: Oct 10 18:46 IST
+"FrameDecoderTest.HandlesManySmallFramesInOneFeed" time elapsed: 00:00:00
+----------------------------------------------------------
+
+10/11 Testing: thread_pool_test
+10/11 Test: thread_pool_test
+Command: "/home/aresvlone/Downloads/Projects/TCP Server/build-asan-ubsan/thread_pool_test"
+Directory: /home/aresvlone/Downloads/Projects/TCP Server/build-asan-ubsan
+"thread_pool_test" start time: Oct 10 18:46 IST
+Output:
+----------------------------------------------------------
+Running ThreadPool tests...
+  -> Submits1000Jobs passed
+  -> ConcurrentSubmissionsFromMultipleThreads passed
+  -> DestructorJoinsCleanlyNoHang passed
+All ThreadPool tests passed successfully!
+<end of output>
+Test time =   0.03 sec
+----------------------------------------------------------
+Test Passed.
+"thread_pool_test" end time: Oct 10 18:46 IST
+"thread_pool_test" time elapsed: 00:00:00
+----------------------------------------------------------
+
+11/11 Testing: all_tests
+11/11 Test: all_tests
+Command: "/home/aresvlone/Downloads/Projects/TCP Server/build-asan-ubsan/all_tests"
+Directory: /home/aresvlone/Downloads/Projects/TCP Server/build-asan-ubsan
+"all_tests" start time: Oct 10 18:46 IST
+Output:
+----------------------------------------------------------
+Running test suite...
+[Test] Protocol original tests...
+  -> Protocol original tests PASSED
+[Test] Fd self-reset bug fix...
+  -> Fd self-reset test PASSED
+[Test] Oversized payload clamping...
+  -> Oversized payload test PASSED
+[Test] Nickname uniqueness and length limits...
+  -> Nickname rules test PASSED
+[Test] Connection limit...
+  -> Connection limit test PASSED
+[Test] Broadcast serialization and failed send cleanup...
+  -> Broadcast serialization and cleanup test PASSED
+[Test] End-to-end client handler with commands...
+  -> End-to-end client handler test PASSED
+[Test] Mode v2 client handler via ThreadPool...
+  -> Mode v2 client handler test PASSED
+[Test] ThreadPool tests...
+  -> ThreadPool tests PASSED
+All tests passed successfully!
+<end of output>
+Test time =   0.11 sec
+----------------------------------------------------------
+Test Passed.
+"all_tests" end time: Oct 10 18:46 IST
+"all_tests" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Oct 10 18:46 IST

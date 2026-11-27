@@ -1,0 +1,6 @@
+build/
+tcp_chat_server
+simple_client
+load_client
+*.o
+.DS_Store

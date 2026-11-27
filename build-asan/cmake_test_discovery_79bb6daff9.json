@@ -1,0 +1,47 @@
+{
+  "tests": 7,
+  "name": "AllTests",
+  "testsuites": [
+    {
+      "name": "FrameDecoderTest",
+      "tests": 7,
+      "testsuite": [
+        {
+          "name": "HandlesHeaderSplitAcrossFeeds",
+          "file": "\/home\/aresvlone\/Downloads\/Projects\/TCP Server\/tests\/protocol_test.cpp",
+          "line": 9
+        },
+        {
+          "name": "HandlesPayloadSplitAcrossFeeds",
+          "file": "\/home\/aresvlone\/Downloads\/Projects\/TCP Server\/tests\/protocol_test.cpp",
+          "line": 22
+        },
+        {
+          "name": "ReturnsSeveralFramesFromOneFeed",
+          "file": "\/home\/aresvlone\/Downloads\/Projects\/TCP Server\/tests\/protocol_test.cpp",
+          "line": 35
+        },
+        {
+          "name": "KeepsLeftoverBytesForTheNextFeed",
+          "file": "\/home\/aresvlone\/Downloads\/Projects\/TCP Server\/tests\/protocol_test.cpp",
+          "line": 48
+        },
+        {
+          "name": "RejectsZeroLength",
+          "file": "\/home\/aresvlone\/Downloads\/Projects\/TCP Server\/tests\/protocol_test.cpp",
+          "line": 65
+        },
+        {
+          "name": "RejectsOversizedLength",
+          "file": "\/home\/aresvlone\/Downloads\/Projects\/TCP Server\/tests\/protocol_test.cpp",
+          "line": 75
+        },
+        {
+          "name": "HandlesManySmallFramesInOneFeed",
+          "file": "\/home\/aresvlone\/Downloads\/Projects\/TCP Server\/tests\/protocol_test.cpp",
+          "line": 85
+        }
+      ]
+    }
+  ]
+}

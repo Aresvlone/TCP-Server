@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/aresvlone/Downloads/Projects/TCP Server/build-asan-ubsan/_deps/googletest-subbuild/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

@@ -1,0 +1,1 @@
+/usr/bin/c++ -fsanitize=address -Wl,--dependency-file=CMakeFiles/simple_client.dir/link.d CMakeFiles/simple_client.dir/tools/simple_client.cpp.o CMakeFiles/simple_client.dir/src/protocol.cpp.o CMakeFiles/simple_client.dir/src/socket_util.cpp.o -o simple_client
